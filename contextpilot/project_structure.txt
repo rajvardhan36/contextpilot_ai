@@ -1,0 +1,37 @@
+ContextPilot/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+│
+├── core/
+│   ├── assistant.py
+│   ├── ollama_client.py
+│   ├── prompt_manager.py
+│   └── tool_manager.py
+│
+├── modules/
+│   ├── knowledge.py
+│   ├── work_manager.py
+│   ├── meeting_assistant.py
+│   ├── memory.py
+│   └── document_processor.py
+│
+├── database/
+│   ├── sqlite_db.py
+│   └── vector_store.py
+│
+├── ui/
+│   ├── dashboard.py
+│   ├── chat.py
+│   ├── knowledge_ui.py
+│   ├── work_ui.py
+│   └── settings.py
+│
+├── data/
+│   ├── documents/
+│   ├── memory/
+│   └── chroma/
+│
+└── assets/
+    └── logo.png
